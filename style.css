@@ -171,6 +171,12 @@ ul {
     background: linear-gradient(135deg, var(--primary-cyan) 0%, var(--primary-blue) 100%);
     color: #070a13;
     box-shadow: 0 4px 20px rgba(56, 189, 248, 0.3);
+    animation: btnPulse 2.8s ease-in-out infinite;
+}
+
+@keyframes btnPulse {
+    0%, 100% { box-shadow: 0 4px 20px rgba(56, 189, 248, 0.3); }
+    50% { box-shadow: 0 4px 32px rgba(56, 189, 248, 0.65), 0 0 0 6px rgba(56, 189, 248, 0.1); }
 }
 
 .btn-primary:hover {
@@ -668,6 +674,12 @@ ul {
     color: var(--primary-cyan);
 }
 
+.chip-exp {
+    border-color: rgba(56, 189, 248, 0.35);
+    color: var(--primary-cyan);
+    font-weight: 600;
+}
+
 .about-side-cards {
     display: flex;
     flex-direction: column;
@@ -772,6 +784,17 @@ ul {
     background: rgba(56, 189, 248, 0.15);
     border-color: var(--primary-cyan);
     color: var(--primary-cyan);
+}
+
+.core-skill {
+    background: rgba(56, 189, 248, 0.08);
+    border-color: rgba(56, 189, 248, 0.25);
+    color: var(--primary-cyan);
+    font-weight: 600;
+}
+
+.core-skill:hover {
+    background: rgba(56, 189, 248, 0.2);
 }
 
 .active-glow {

@@ -397,6 +397,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     revealElements.forEach(el => revealObserver.observe(el));
 
+    // Fire stat counter on page load for hero stats already visible on screen
+    setTimeout(() => {
+        document.querySelectorAll('#hero-stats .stat-number').forEach(stat => {
+            animateStatNumber(stat);
+        });
+    }, 600);
+
     function animateStatNumber(el) {
         if (el.dataset.animated) return;
         el.dataset.animated = true;
